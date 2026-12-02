@@ -4,19 +4,25 @@ A desktop demonstration tool for multi-objective molecular design within the Saf
 
 ## Overview
 
-The application employs Generative Flow Networks (GFlowNets), which learn to generate molecules with probabilities proportional to their rewards. Model training is based on the [GFlowNet implementation developed by Recursion Pharmaceuticals](https://github.com/recursionpharma/gflownet), with the original proxy models replaced by RDKit molecular descriptors and a custom reward evaluation class that accounts for user-defined design objectives.
+The application employs Generative Flow Networks (GFlowNets), originally introduced by Bengio et al. (2021), which learn to generate molecules with probabilities proportional to their rewards. The original implementation is available in the [GFNOrg repository](https://github.com/gfnorg/gflownet).
+
+The application utilises the fragment-based molecular generation framework developed by [Recursion Pharmaceuticals](https://github.com/recursionpharma/gflownet). The underlying GFlowNet source code is used without modification. A custom reward evaluation interface was developed at NTUA to bypass the original proxy models and directly supply reward signals to the generative model using RDKit molecular descriptors, molecular similarity metrics and user-defined design objectives.
 
 Through an interactive graphical interface, users can define molecular property predictors and design objectives, train generative models, and generate, visualise and evaluate molecular candidates. The application also supports structural diversity assessment and the selection of diverse, high-reward candidates.
 
 ## Windows Desktop Application (.exe)
 
-Download `GenAI.exe` from the **Releases** section of this repository and launch the application. No separate Python installation or programming experience is required.
+[![Download EXE file](https://img.shields.io/badge/Download-EXE%20file-blue?style=for-the-badge&logo=windows&logoColor=white)](../../releases/latest/download/MolecularDesign.exe)
+
+Download and launch `MolecularDesign.exe`. All required software dependencies are bundled within the standalone executable. No separate installation of Python, GFlowNet or additional application files is required.
 
 All molecular property calculations, model training and molecule generation are performed locally. A preconfigured Ranolazine multi-property optimisation (MPO) example from the GuacaMol benchmark and interactive help icons provide guidance throughout the application.
 
 ## Third-Party Software
 
-The application incorporates the GFlowNet implementation developed by Recursion Pharmaceuticals. The original licence and copyright notices for bundled third-party software accompany the distribution.
+The application incorporates the GFlowNet implementation developed by Recursion Pharmaceuticals, distributed under the MIT License. The original source code is available in their GitHub repository.
+
+Licence and copyright notices for bundled third-party software accompany the distribution.
 
 ## References
 
