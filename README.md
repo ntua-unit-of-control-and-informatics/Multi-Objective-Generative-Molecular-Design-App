@@ -24,6 +24,14 @@ The application incorporates the GFlowNet implementation developed by Recursion 
 
 The original [licence and copyright notice](THIRD_PARTY_LICENSES/GFlowNet_Recursion_Pharmaceuticals_LICENSE.txt) are retained.
 
+## Licence
+
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE-CC-BY-NC-SA.txt)
+
+The original application components developed by NTUA are licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)](LICENSE-CC-BY-NC-SA.txt).
+
+Third-party software incorporated into the application remains subject to its respective original licences.
+
 ## Acknowledgements
 
 This work has been funded by the European Union’s Horizon Europe Research and Innovation programme under project PINK (Grant Agreement No. 101137809).
