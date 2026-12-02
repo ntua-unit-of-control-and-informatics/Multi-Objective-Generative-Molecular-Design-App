@@ -12,17 +12,21 @@ Through an interactive graphical interface, users can define molecular property 
 
 ## Windows Desktop Application (.exe)
 
-[![Download EXE file](https://img.shields.io/badge/Download-EXE%20file-blue?style=for-the-badge&logo=windows&logoColor=white)](../../releases/latest/download/MolecularDesign.exe)
+[![Download EXE](https://img.shields.io/badge/Download%20EXE-v1.0.0-blue?style=for-the-badge&logo=windows&logoColor=white)](../../releases/download/v1.0.0/MolecularDesign.exe)
 
-Download and launch `MolecularDesign.exe`. All required software dependencies are bundled within the standalone executable. No separate installation of Python, GFlowNet or additional application files is required.
+Download and launch `MolecularDesign.exe`. The application is distributed as a standalone executable. No separate installation of Python, GFlowNet or additional application files is required.
 
 All molecular property calculations, model training and molecule generation are performed locally. A preconfigured Ranolazine multi-property optimisation (MPO) example from the GuacaMol benchmark and interactive help icons provide guidance throughout the application.
 
 ## Third-Party Software
 
-The application incorporates the GFlowNet implementation developed by Recursion Pharmaceuticals, distributed under the MIT License. The original source code is available in their GitHub repository.
+The application incorporates the GFlowNet implementation developed by Recursion Pharmaceuticals, distributed under the MIT License.
 
-Licence and copyright notices for bundled third-party software accompany the distribution.
+The original [licence and copyright notice](THIRD_PARTY_LICENSES/GFlowNet_Recursion_Pharmaceuticals_LICENSE.txt) are retained.
+
+## Funding Acknowledgement
+
+This application was developed within the PINK project, funded by the European Union under the Horizon Europe research and innovation programme (Grant Agreement No. [GRANT NUMBER]).
 
 ## References
 
