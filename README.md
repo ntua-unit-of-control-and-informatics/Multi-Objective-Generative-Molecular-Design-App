@@ -24,9 +24,9 @@ The application incorporates the GFlowNet implementation developed by Recursion 
 
 The original [licence and copyright notice](THIRD_PARTY_LICENSES/GFlowNet_Recursion_Pharmaceuticals_LICENSE.txt) are retained.
 
-## Funding Acknowledgement
+## Acknowledgements
 
-This application was developed within the PINK project, funded by the European Union under the Horizon Europe research and innovation programme (Grant Agreement No. [GRANT NUMBER]).
+This work has been funded by the European Union’s Horizon Europe Research and Innovation programme under project PINK (Grant Agreement No. 101137809).
 
 ## References
 
