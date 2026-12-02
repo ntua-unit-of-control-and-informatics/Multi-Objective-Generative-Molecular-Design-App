@@ -6,7 +6,7 @@ A desktop demonstration tool for multi-objective molecular design within the Saf
 
 The application employs Generative Flow Networks (GFlowNets), originally introduced by Bengio et al. (2021), which learn to generate molecules with probabilities proportional to their rewards. The original implementation is available in the [GFNOrg repository](https://github.com/gfnorg/gflownet).
 
-The application utilises the fragment-based molecular generation framework developed by [Recursion Pharmaceuticals](https://github.com/recursionpharma/gflownet). The underlying GFlowNet source code is used without modification. A custom reward evaluation interface was developed at NTUA to bypass the original proxy models and directly supply reward signals to the generative model using RDKit molecular descriptors, molecular similarity metrics and user-defined design objectives.
+The application utilises the fragment-based molecular generation framework developed by [Recursion Pharmaceuticals](https://github.com/recursionpharma/gflownet) ([commit da99940](https://github.com/recursionpharma/gflownet/tree/da999404e997a302a81773eb183b1da6ec2a4449)). The underlying GFlowNet source code is used without modification. A custom reward evaluation interface was developed at NTUA to bypass the original proxy models and directly supply reward signals to the generative model based on RDKit molecular descriptors, molecular similarity metrics and user-defined design objectives.
 
 Through an interactive graphical interface, users can define molecular property predictors and design objectives, train generative models, and generate, visualise and evaluate molecular candidates. The application also supports structural diversity assessment and the selection of diverse, high-reward candidates.
 
