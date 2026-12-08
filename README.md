@@ -12,7 +12,7 @@ Through an interactive graphical interface, users can define molecular property 
 
 ## Windows Desktop Application (.exe)
 
-[![Download EXE](https://img.shields.io/badge/Download%20EXE-v1.0.0-blue?style=for-the-badge&logo=windows&logoColor=white)](../../releases/download/v1.0.0/MolecularDesign.exe)
+[![Download EXE](https://img.shields.io/badge/Download%20EXE-v1.0.1-blue?style=for-the-badge&logo=windows&logoColor=white)](../../releases/download/v1.0.1/MolecularDesign.exe)
 
 Download and launch `MolecularDesign.exe`. The application is distributed as a standalone executable. No separate installation of Python, GFlowNet or additional application files is required.
 
@@ -20,9 +20,9 @@ All molecular property calculations, model training and molecule generation are 
 
 ## Third-Party Software
 
-The application incorporates the GFlowNet implementation developed by Recursion Pharmaceuticals, distributed under the MIT License.
+The application incorporates the GFlowNet implementation developed by Recursion Pharmaceuticals, distributed under the MIT License, alongside additional third-party software libraries and graphical assets.
 
-The original [licence and copyright notice](THIRD_PARTY_LICENSES/GFlowNet_Recursion_Pharmaceuticals_LICENSE.txt) are retained.
+Third-party licences, copyright notices, dependency inventories and source availability information are provided in the [THIRD_PARTY_LICENSES](THIRD_PARTY_LICENSES/) directory.
 
 ## Licence
 
