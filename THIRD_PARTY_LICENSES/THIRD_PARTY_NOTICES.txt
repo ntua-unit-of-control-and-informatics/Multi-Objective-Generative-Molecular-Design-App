@@ -1,0 +1,13 @@
+MolecularDesign 1.0.1 — third-party software notices
+Multi-Objective Generative Molecular Design, National Technical University of Athens (PINK project)
+
+Independent third-party components remain subject to their own copyright and licence terms. The application CC BY-NC-SA 4.0 licence does not replace or restrict those terms. Original collected notices are organized by component in packages/, runtime/, assets/, fonts/, upstream/ and additional-installed-notices/. The inventories identify the components recorded in the release build report; conda-forge-builds.csv describes installed runtime packages, not necessarily every bundled component.
+
+GFlowNet: Recursion Pharmaceuticals implementation; original MIT licence and synthetic-accessibility scoring notice in assets/GFlowNet/. The illustration acknowledgement is in the same folder.
+3Dmol.js: version 2.5.3; original primary licence and exact bundle sidecar in assets/3Dmol-2.5.3/. Additional minified dependency notices remain to be verified.
+Cairo: version 1.18.0; standard LGPL 2.1 and MPL 1.1 texts and version-matched upstream source reference in runtime/Cairo-1.18.0/. Exact build provenance remains open.
+Python components: original collected package and vendored-component notices, and available source snapshots, are provided separately.
+Fonts: retain their own terms; see fonts/ and the Matplotlib licence. Amadeus.ttf and FreeSans.ttf are absent from this release report and payload evidence.
+Microsoft components: retained runtime terms are not a grant of onward redistribution by themselves. Actual redistribution must be covered by applicable developer terms.
+
+This folder records collected notices and sources for the identified release build. It is not a statement that all obligations have been satisfied. See SOURCE_AVAILABILITY.txt and README.md for coverage and outstanding items. Do not distribute the executable until the outstanding obligations are closed.

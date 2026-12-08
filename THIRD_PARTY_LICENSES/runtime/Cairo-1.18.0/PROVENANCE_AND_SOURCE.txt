@@ -1,0 +1,11 @@
+Cairo 1.18.0 — 2D graphics library used by RDKit molecular drawing.
+Payload: rdkit.libs/cairo-2-cdef06e4bc94d44a2ee7baba703d2fcd.dll
+SHA-256 (recorded by Windows verifier): 7673ee69472ea4f7d8509646a9591d60fdf042a398f3f5ec31cae1288643b494
+Version reported by cairo_version_string(): 1.18.0.
+Cairo upstream offers LGPL 2.1 or MPL 1.1. The accompanying texts are standard copies of those licenses. The intended route for Cairo's dual-licensed implementation is MPL 1.1, subject to the applicable source-file terms and all conditions being met.
+Upstream project: https://www.cairographics.org/
+Version announcement: https://www.cairographics.org/news/cairo-1.18.0/
+Upstream source archive: https://cairographics.org/releases/cairo-1.18.0.tar.xz
+RDKit wheel: https://pypi.org/project/rdkit/2023.9.6/
+Wheel build project: https://github.com/kuelumbus/rdkit-pypi
+The upstream tarball is a version-matched source reference, not a verified exact corresponding source package for this DLL. The DLL's build patches and original copyright notices have not yet been established. Complete these before distributing the executable. Do not treat this notice as a completed source offer.

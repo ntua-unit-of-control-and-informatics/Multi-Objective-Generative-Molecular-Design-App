@@ -1,0 +1,1 @@
+Computer Modern font notices (including BaKoMa and the font-specific terms) are reproduced in the original collected Matplotlib 3.10.8 licence at ../packages/matplotlib-3.10.8/matplotlib-3.10.8.dist-info/LICENSE. Refer to that full file, rather than treating all Matplotlib fonts as having one common licence.

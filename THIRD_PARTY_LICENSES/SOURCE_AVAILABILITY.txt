@@ -1,0 +1,10 @@
+MolecularDesign 1.0.1 — third-party source availability
+
+Python source snapshots: sources/MolecularDesign_v1_0_1_PYTHON_SOURCES.zip is available alongside this notice. It contains installed source-form snapshots of certifi 2026.11.20, tqdm 4.70.1, pip 26.2.2 (including vendored certifi), and setuptools 84.2.1 (including vendored dependencies). The original licences apply. See sources/python_module_coverage.csv for the module-path comparison with the release report. The setuptools._vendor entry is a namespace entry without a matching standalone .py file; the table does not establish full upstream or corresponding-source coverage.
+
+Cairo 1.18.0 upstream source: https://cairographics.org/releases/cairo-1.18.0.tar.xz
+The version is confirmed by the DLL's own version function. The exact patches, copyright notices and build materials for the RDKit wheel's DLL remain to be verified. See runtime/Cairo-1.18.0/PROVENANCE_AND_SOURCE.txt.
+
+Other native components: source references in package notices are retained; they are not a substitute for checking required corresponding source for compiled or statically embedded dependencies. This folder does not yet include a verified complete corresponding-source archive for all native components.
+
+For the Mozilla Public License terms, see https://www.mozilla.org/en-US/MPL/1.1/ and https://www.mozilla.org/en-US/MPL/2.0/. Recipients' rights under third-party licences are not limited by the separate application licence. Before distributing the executable, complete missing notices and corresponding source, and keep the required sources accessible alongside the identified release.

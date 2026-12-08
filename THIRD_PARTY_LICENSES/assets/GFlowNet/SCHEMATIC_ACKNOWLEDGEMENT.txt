@@ -1,0 +1,4 @@
+GFlowNet schematic (assets/gflownet_flow_schematic.png)
+Illustration created by the NTUA development team, inspired by the visual explanation in Emmanuel Bengio's blog post accompanying Bengio et al. (2021), Flow Network based Generative Models for Non-Iterative Diverse Candidate Generation.
+Original blog post: https://folinoid.com/w/gflownet/
+This acknowledgement records the developer's stated provenance; it does not assert permission to reproduce any third-party illustration. Independently created application material is distinct from the original blog artwork.

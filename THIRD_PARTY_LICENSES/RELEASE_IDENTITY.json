@@ -1,0 +1,10 @@
+{
+  "exe": "MolecularDesign.exe",
+  "exe_sha256": "c8575bd6d9dafaa9a3d09281044e61aaa0c5bf694ece24b55da46a176d503db0",
+  "exe_bytes": 272275456,
+  "report_sha256": "02dbf5d636148ca2da2aa68b093a77056714a0219d00ca470a7541df65ce78ec",
+  "python": "3.10.19 | packaged by conda-forge | (main, Jan 26 2026, 23:39:36) [MSC v.1944 64 bit (AMD64)]",
+  "native_entries": 491,
+  "version": "1.0.1",
+  "scope": "Hashes recorded by the supplied Windows verification script. Executable itself was not uploaded for independent hashing."
+}
