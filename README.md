@@ -18,6 +18,10 @@ Download and launch `MolecularDesign.exe`. The application is distributed as a s
 
 All molecular property calculations, model training and molecule generation are performed locally. A preconfigured Ranolazine multi-property optimisation (MPO) example from the GuacaMol benchmark and interactive help icons provide guidance throughout the application.
 
+## Example of Generated Molecular Designs
+
+An [example dataset](example_of_generated_designs.csv) obtained from a single run of the Ranolazine demonstration case study is provided. The dataset contains 500 generated molecular candidates represented as SMILES, alongside calculated molecular properties and aggregated reward scores. It serves as an illustrative example of the molecular design outputs produced by the application.
+
 ## Third-Party Software
 
 The application incorporates the GFlowNet implementation developed by Recursion Pharmaceuticals, distributed under the MIT License, alongside additional third-party software libraries and graphical assets.
